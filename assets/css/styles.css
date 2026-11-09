@@ -15,12 +15,12 @@
   --color-primary: #55fc02;      /* xanh thương hiệu */
   --color-primary-dark: #000000;
   --color-accent: #ff0000;       /* tím nhấn */
-  --color-text: #ffffff;         /* chữ chính */
+  --color-text: #fffefe;         /* chữ chính */
   --color-text-soft: #55fc02;    /* chữ phụ */
   --color-bg: #000000;           /* nền trang */
-  --color-surface: #0080ff;      /* nền vùng nhấn */
+  --color-surface: #3569f8;      /* nền vùng nhấn */
   --color-border: #00ff40;       /* viền */
-  --color-chip: #eff6ff;         /* nền chip kỹ năng */
+  --color-chip: #fdfdfd;         /* nền chip kỹ năng */
 
   /* --- Typography --- */
   --font-base: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
@@ -248,7 +248,7 @@ ul {
 
 .btn-primary {
   background: var(--color-primary);
-  color: #f7f4f7;
+  color: #fcfcfd;
   box-shadow: var(--shadow);
 }
 .btn-primary:hover { background: var(--color-primary-dark); }
@@ -452,4 +452,341 @@ ul {
     transition: none !important;
     scroll-behavior: auto !important;
   }
+}
+/* ==========================================================
+   CONTACT FORM
+========================================================== */
+
+.contact-form-section{
+    background: linear-gradient(
+        180deg,
+        var(--color-bg),
+        var(--color-surface)
+    );
+}
+
+.contact-form-card{
+
+    max-width:900px;
+
+    margin:auto;
+
+    padding:40px;
+
+    background:rgba(255,255,255,.03);
+
+    border:1px solid var(--color-border);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+}
+
+.contact-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:24px;
+
+}
+
+.form-grid{
+
+    display:grid;
+
+    grid-template-columns:1fr;
+
+    gap:20px;
+
+}
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.form-group label{
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+}
+
+.form-group input,
+
+.form-group select,
+
+.form-group textarea{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border-radius:8px;
+
+    border:1px solid var(--color-border);
+
+    background:#111;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.2s;
+
+}
+
+.form-group input:focus,
+
+.form-group select:focus,
+
+.form-group textarea:focus{
+
+    border-color:var(--color-primary);
+
+    box-shadow:0 0 0 3px rgba(85,252,2,.15);
+
+}
+
+.form-group textarea{
+
+    resize:vertical;
+
+    min-height:180px;
+
+}
+
+.form-group small{
+
+    margin-top:8px;
+
+    color:var(--color-text-soft);
+
+    font-size:.85rem;
+
+}
+
+.checkbox-group{
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:10px;
+
+}
+
+.checkbox-group input{
+
+    width:18px;
+
+    height:18px;
+
+    margin-top:4px;
+
+}
+
+.button-group{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:16px;
+
+}
+
+.form-group input:disabled{
+
+    opacity:.6;
+
+    cursor:not-allowed;
+
+}
+
+@media(min-width:768px){
+
+.form-grid{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+/* ==========================================================
+   BUTTON HOVER EFFECT
+========================================================== */
+
+.button-group .btn{
+
+    position: relative;
+
+    overflow: hidden;
+
+    transition:
+        all .35s ease;
+
+}
+
+/* Hiệu ứng ánh sáng chạy */
+.button-group .btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:70%;
+
+    height:100%;
+
+    background:linear-gradient(
+        120deg,
+        transparent,
+        rgba(255,255,255,.45),
+        transparent
+    );
+
+    transform:skewX(-25deg);
+
+    transition:.7s;
+
+}
+
+.button-group .btn:hover::before{
+
+    left:160%;
+
+}
+
+/* Hover */
+
+.button-group .btn:hover{
+
+    transform:translateY(-4px) scale(1.03);
+
+}
+
+/* Khi nhấn */
+
+.button-group .btn:active{
+
+    transform:translateY(0) scale(.96);
+
+}
+
+/* Nút gửi */
+
+.button-group .btn-primary:hover{
+
+    background:linear-gradient(
+        135deg,
+        #55fc02,
+        #00d96f
+    );
+
+    color:#000;
+
+    box-shadow:
+        0 0 15px rgba(85,252,2,.35),
+        0 10px 30px rgba(85,252,2,.25);
+
+}
+
+/* Nút xóa */
+
+.button-group .btn-outline:hover{
+
+    background:var(--color-primary);
+
+    color:#000;
+
+    border-color:var(--color-primary);
+
+    box-shadow:
+        0 0 15px rgba(85,252,2,.25);
+
+}
+/* ==========================================================
+   TITLE EFFECT
+========================================================== */
+
+/* Hiệu ứng chung cho tất cả tiêu đề */
+
+.hero-title,
+.section-title{
+
+    position: relative;
+
+    display: inline-block;
+
+    transition: all .4s ease;
+
+    cursor: default;
+
+}
+
+/* Gạch chân chạy */
+
+.hero-title::after,
+.section-title::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:4px;
+
+    border-radius:999px;
+
+    background:linear-gradient(
+        90deg,
+        var(--color-primary),
+        #00ffff
+    );
+
+    transition:width .4s ease;
+
+}
+
+/* Hover */
+
+.hero-title:hover,
+.section-title:hover{
+
+    color:var(--color-primary);
+
+    transform:translateY(-3px);
+
+    text-shadow:
+        0 0 10px rgba(85,252,2,.4),
+        0 0 20px rgba(85,252,2,.25);
+
+}
+
+/* Hiện gạch chân */
+
+.hero-title:hover::after,
+.section-title:hover::after{
+
+    width:100%;
+
 }

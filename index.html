@@ -31,7 +31,7 @@
       <!-- NAV dùng Flexbox (xem styles.css) -->
       <nav class="main-nav" aria-label="Điều hướng chính">
         <ul class="nav-list">
-          <li><a href="#about">Giới thiụ</a></li>
+          <li><a href="#about">Giới thiệu</a></li>
           <li><a href="#skills">Kỹ năng</a></li>
           <li><a href="#projects">Dự án</a></li>
           <li><a href="#contact">Liên hệ</a></li>
@@ -49,7 +49,7 @@
       <div class="container hero-inner">
         <div class="hero-text">
           <p class="eyebrow">Xin chào, tôi là</p>
-          <h1 class="hero-title">Hà Thị Kim Lệ 1111</h1>
+          <h1 class="hero-title">Hà Thị Kim Lệ</h1>
           <p class="hero-role">Frontend Developer &amp; UI Enthusiast</p>
           <p class="hero-desc">
             Tôi xây dựng giao diện web sạch sẽ, dễ tiếp cận và responsive.
@@ -181,7 +181,7 @@
         <ul class="contact-list">
           <li><span class="contact-label">Email</span> <a href="mailto:hale96226@gmail.com">hale96226@gmail.com</a></li>
           <li><span class="contact-label">GitHub</span> <a href="#">github.com/hale96226-jpg</a></li>
-          <li><span class="contact-label">Facebook</span> <a href="https://facebook.com/kimle.05th3">/in/</a></li>
+          <li><span class="contact-label">Facebook</span> <a href="https://www.facebook.com/share/19rXhwm8rf/?mibextid=wwXIfr">https://www.facebook.com/share/19rXhwm8rf/?mibextid=wwXIfr</a></li>
         </ul>
       </div>
     </section>
@@ -201,3 +201,123 @@
 </body>
 
 </html>
+<!-- ========================================================== -->
+<!-- FORM LIÊN HỆ NÂNG CAO -->
+<!-- ========================================================== -->
+<section class="section contact-form-section">
+  <div class="container">
+
+    <div class="contact-form-card">
+
+      <h2 class="section-title">Gửi tin nhắn cho tôi</h2>
+
+      <p class="section-sub">
+        Các trường có dấu <strong>*</strong> là bắt buộc.
+      </p>
+
+      <form class="contact-form">
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="fullname">Nguyen Van A *</label>
+
+            <input
+              id="fullname"
+              type="text"
+              placeholder="Ví dụ: Nguyen Van A"
+              required>
+
+            <small>Nhập ít nhất 2 ký tự.</small>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email *</label>
+
+            <input
+              id="email"
+              type="email"
+              placeholder="abc@example.com"
+              required>
+
+            <small>Nhập địa chỉ email hợp lệ.</small>
+          </div>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="subject">Chủ đề *</label>
+
+          <select id="subject" required>
+            <option value="">-- Chọn chủ đề --</option>
+            <option>Tuyển dụng</option>
+            <option>Hợp tác</option>
+            <option>Hỏi đáp</option>
+            <option>Khác</option>
+          </select>
+
+        </div>
+
+        <div class="form-group">
+
+          <label for="message">Nội dung *</label>
+
+          <textarea
+            id="message"
+            rows="7"
+            minlength="10"
+            maxlength="1000"
+            placeholder="Bạn muốn trao đổi điều gì?"
+            required></textarea>
+
+          <small>Nội dung từ 10 đến 1000 ký tự.</small>
+
+        </div>
+
+        <div class="checkbox-group">
+
+          <input
+            type="checkbox"
+            id="agree"
+            required>
+
+          <label for="agree">
+            Tôi đồng ý để thông tin trên được dùng nhằm phản hồi tin nhắn.
+          </label>
+
+        </div>
+
+        <div class="form-group">
+
+          <label>Trường minh họa trạng thái vô hiệu hóa</label>
+
+          <input
+            type="text"
+            placeholder="Trường này đang bị vô hiệu hóa"
+            disabled>
+
+        </div>
+
+        <div class="button-group">
+
+          <button
+            type="submit"
+            class="btn btn-primary">
+            Gửi tin nhắn
+          </button>
+
+          <button
+            type="reset"
+            class="btn btn-outline">
+            Xóa nội dung
+          </button>
+
+        </div>
+
+      </form>
+
+    </div>
+
+  </div>
+</section>
